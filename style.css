@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- saved from url=(0081)file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/index.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liceo Monte Horeb - 15.º Aniversario</title>
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/style.css">
+<style type="text/css" id="operaUserStyle"></style></head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Liceo Monte Horeb</h1>
+        <img src="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/logo.png" alt="Logo del Liceo">
+        <nav>
+            <a href="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/index.html#sobre">Sobre Nosotros</a>
+            <a href="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/index.html#aniversario">15.º Aniversario</a>
+            <a href="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/index.html#galeria">Galería</a>
+            <a href="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/index.html#noticias">Noticias</a>
+            <a href="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/index.html#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- SOBRE NOSOTROS -->
+    <section id="sobre">
+        <h2>Sobre Nosotros</h2>
+        <p>El Liceo Monte Horeb ha formado generaciones de estudiantes con excelencia académica y valores sólidos. Fundado en el año 2010, el colegio se ha destacado por su compromiso con la educación integral.</p>
+        <h3>Misión</h3>
+        <p>Brindar una educación de calidad basada en principios éticos, espirituales y académicos.</p>
+        <h3>Visión</h3>
+        <p>Ser un referente educativo en la formación de estudiantes líderes y comprometidos con la sociedad.</p>
+    </section>
+
+    <!-- 15.º ANIVERSARIO -->
+    <section id="aniversario">
+        <h2>15.º Aniversario</h2>
+        <p>Este año celebramos nuestro 15.º aniversario con actividades especiales para estudiantes, padres y la comunidad educativa.</p>
+        <img src="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/aniversario.jpg" alt="Celebración del aniversario" class="imagen-aniversario">
+        <h3>Actividades</h3>
+        <ul>
+            <li>Acto conmemorativo</li>
+            <li>Feria cultural y deportiva</li>
+            <li>Exposición de proyectos estudiantiles</li>
+        </ul>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria">
+        <h2>Galería de Fotos</h2>
+        <div class="galeria">
+            <img src="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/foto1.jpg" alt="Foto 1">
+            <img src="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/foto2.jpg" alt="Foto 2">
+            <img src="file:///C:/Users/eduar/OneDrive/Desktop/pagina%20liceo%20Monte%20horeb/foto3.jpg" alt="Foto 3">
+        </div>
+    </section>
+
+    <!-- NOTICIAS -->
+    <section id="noticias">
+        <h2>Noticias y Novedades</h2>
+        <div class="noticia">
+            <h3>Inauguración del laboratorio de ciencias</h3>
+            <p>El colegio presentó su nuevo laboratorio equipado con la última tecnología para los estudiantes.</p>
+        </div>
+        <div class="noticia">
+            <h3>Campeones en torneo de fútbol</h3>
+            <p>Nuestro equipo ganó el campeonato intercolegial demostrando disciplina y talento.</p>
+        </div>
+        <div class="noticia">
+            <h3>Programa de becas 2025</h3>
+            <p>Se abrió la convocatoria para becas académicas destinadas a estudiantes destacados.</p>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p><strong>Dirección:</strong> 5a Avenida, Ciudad de Guatemala</p>
+        <p><strong>Teléfono:</strong> (502) 1234-5678</p>
+        <p><strong>Email:</strong> info@liceomontehoreb.edu.gt</p>
+
+        <h3>Formulario de Contacto</h3>
+        <form>
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo electrónico">
+            <textarea rows="4" placeholder="Escribe tu mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2025 Liceo Monte Horeb | Página creada para el 15.º aniversario</p>
+    </footer>
+
+
+
+</body></html>
